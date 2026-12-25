@@ -1,5 +1,5 @@
 import Entete from "./components/Entete";
-import CarteProduit from "./components/CarteProduit";
+import Catalogue from "./components/Catalogue";
 import { catalogue } from "./catalogue";
 
 function App() {
@@ -9,11 +9,7 @@ function App() {
 
       <main className="page">
         <section className="catalogue-section">
-          <div className="grille">
-            {catalogue.map((produit) => (
-              <CarteProduit key={produit.id} produit={produit} />
-            ))}
-          </div>
+          <Catalogue produits={catalogue} />
         </section>
       </main>
     </>
