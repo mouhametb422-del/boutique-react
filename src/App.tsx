@@ -8,9 +8,13 @@ function App() {
       <Entete nombreArticles={0} />
 
       <main className="page">
-        <section className="catalogue-section">
+        <section>
           <Catalogue produits={catalogue} />
         </section>
+
+        <aside className="panier">
+          <h2>Mon panier</h2>
+        </aside>
       </main>
     </>
   );
