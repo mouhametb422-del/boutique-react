@@ -2,6 +2,7 @@ import { useState } from "react";
 import Entete from "./components/Entete";
 import Catalogue from "./components/Catalogue";
 import Panier from "./components/Panier";
+import BarreFiltres from "./components/BarreFiltres";
 import { catalogue } from "./catalogue";
 import {
   ajouterAuPanier,
@@ -40,27 +41,12 @@ function App() {
 
       <main className="page">
         <section>
-          <div className="filtres">
-            <input
-              type="search"
-              aria-label="Rechercher un produit"
-              placeholder="Rechercher un produit"
-              value={recherche}
-              onChange={(e) => setRecherche(e.target.value)}
-            />
-
-            <select
-              aria-label="Filtrer par catégorie"
-              value={categorie}
-              onChange={(e) => setCategorie(e.target.value)}
-            >
-              <option value="toutes">Toutes les catégories</option>
-              <option value="vetements">Vêtements</option>
-              <option value="chaussures">Chaussures</option>
-              <option value="accessoires">Accessoires</option>
-              <option value="maison">Maison</option>
-            </select>
-          </div>
+          <BarreFiltres
+            recherche={recherche}
+            categorie={categorie}
+            onRechercheChange={setRecherche}
+            onCategorieChange={setCategorie}
+          />
 
           {produitsAffiches.length === 0 ? (
             <p>Aucun produit ne correspond à votre recherche.</p>
