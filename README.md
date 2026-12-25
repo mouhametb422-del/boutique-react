@@ -4,7 +4,12 @@
 
 Dans l’atelier 1, il fallait appeler les fonctions
 afficherPanier() et afficherCatalogue() après certaines actions.
-Dans React, la modification de l’état déclenche un nouveau rendu.
+Dans React, la modification de l’état déclenche un nouveau rendu. 
+Dans l’atelier 1, afficherPanier() était appelé directement
+trois fois et afficherCatalogue() une fois au démarrage.
+Les filtres utilisaient aussi afficherCatalogue() comme gestionnaire.
+Dans React, aucun appel manuel à ces fonctions d’affichage
+n’est nécessaire.
 
 ### Fichiers identiques
 
